@@ -1,0 +1,13 @@
+feature,distance,extract_ms,search_ms,total_ms
+color,euclidean,0.18,4.49,4.81
+color,cosine,0.16,2.44,2.64
+color,chi2,0.19,11.30,11.55
+hog,euclidean,0.20,32.26,32.51
+hog,cosine,0.35,29.06,29.44
+hog,chi2,0.20,114.09,114.31
+lbp,euclidean,10.21,0.48,10.66
+lbp,cosine,10.27,0.75,11.06
+lbp,chi2,10.58,1.54,12.24
+combined,euclidean,26.37,74.41,102.28
+combined,cosine,22.01,41.91,64.30
+combined,chi2,25.72,151.77,177.41
